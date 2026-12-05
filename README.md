@@ -28,6 +28,12 @@ Claude Code, from a local copy of this folder:
 claude --plugin-dir ./kz-marketing-skills
 ```
 
+Grok Build (checked with `grok` 1.0.92: all four skills are discovered):
+
+```bash
+grok plugin install 2gelbuy/kz-marketing-skills --trust
+```
+
 Any other agent that reads `SKILL.md` files: copy the folders under `skills/` into its skills directory.
 
 ## What the plugin runs
