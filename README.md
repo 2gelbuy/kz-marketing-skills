@@ -1,5 +1,7 @@
 # Kazakhstan Marketing Kit
 
+[![Grok Build skills](https://github.com/2gelbuy/kz-marketing-skills/actions/workflows/grok-skills.yml/badge.svg)](https://github.com/2gelbuy/kz-marketing-skills/actions/workflows/grok-skills.yml)
+
 Four agent skills for marketing a business in Kazakhstan. Each one carries dated facts from official sources, reference files with the tables and wording behind them, and a short working method, so an assistant stops answering Kazakhstan questions with advice written for other markets.
 
 | Skill | Use it for |
